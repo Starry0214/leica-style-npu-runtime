@@ -1,0 +1,22 @@
+# Generated binaries and temporary model weights
+*.onnx
+!models/styletrans_low_864x1120.onnx
+!models/styletrans_high_864x1120.onnx
+!models/colorfix_544x544.onnx
+!models/selfie_seg.onnx
+*.bin
+*.so
+*.apk
+*.dex
+*.jar
+*.aar
+
+# Build & scratch outputs
+out/
+build/
+tmp/
+dummy_models/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

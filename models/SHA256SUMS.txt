@@ -1,0 +1,5 @@
+# SHA-256 checksums for bundled fp32 style-transfer ONNX models
+5331a5e8954e31c57f46a39439357af69ae0f4426f94ffab95c663881735d9b4  styletrans_low_864x1120.onnx  (15733402 bytes)
+160090cf797eb4aa76744be3f7383fbb6f42ae1e05d155b3b209ac2714dfb261  styletrans_high_864x1120.onnx  (15733402 bytes)
+fd748c5f49fbe67429cf68e654dec2e9ad93a0f11406b73c3e62e4ac572ca6b3  colorfix_544x544.onnx  (31091461 bytes)
+3b2a53a26b6e7c00b5e2415443e45dfa8c66c62bd496f7f2ee7dcf9ce47dea4f  selfie_seg.onnx  (251097 bytes)
